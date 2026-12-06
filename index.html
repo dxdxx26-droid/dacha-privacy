@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Как игра «Дачный багажник» хранит прогресс и обрабатывает данные в рекламной версии для Android.">
+  <meta name="referrer" content="no-referrer">
+  <title>Политика конфиденциальности · Дачный багажник</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #fcfaf4;
+      --canvas: #f0eee3;
+      --ink: #202b25;
+      --muted: #46564b;
+      --green: #164c38;
+      --rule: #d7dcd0;
+      --title: Georgia, "Times New Roman", serif;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--canvas);
+      color: var(--ink);
+      font: 1.0625rem/1.65 system-ui, sans-serif;
+      overflow-wrap: anywhere;
+    }
+    a { color: var(--green); text-underline-offset: .2em; }
+    a:hover { text-decoration-thickness: .14em; }
+    a:focus-visible { outline: 3px solid #98631d; outline-offset: 4px; }
+    .wrap { width: min(67rem, calc(100% - 2rem)); margin-inline: auto; }
+    .skip {
+      position: absolute;
+      top: .75rem;
+      left: .75rem;
+      transform: translateY(-200%);
+      background: var(--paper);
+      padding: .5rem 1rem;
+    }
+    .skip:focus { transform: none; }
+    .hero {
+      padding-block: clamp(2.5rem, 8vw, 5.25rem);
+      background: #193c30;
+      color: #fffaf0;
+      border-bottom: .35rem solid #bba67b;
+    }
+    .game { margin: 0 0 .75rem; color: #e4dcc0; font-weight: 650; }
+    h1, h2 { font-family: var(--title); font-weight: 600; line-height: 1.1; }
+    h1 { margin: 0 0 1.25rem; max-width: 13em; font-size: clamp(2rem, 6vw, 4.25rem); }
+    .version { margin: 0; color: #eee8d8; }
+    .layout {
+      display: grid;
+      grid-template-columns: minmax(0, 12.5rem) minmax(0, 1fr);
+      align-items: start;
+      gap: clamp(1.25rem, 4vw, 3rem);
+      padding-block: clamp(1.25rem, 5vw, 3rem);
+    }
+    nav { position: sticky; top: 1rem; }
+    nav p { margin: 0 0 .4rem; font-weight: 700; }
+    nav ul { list-style: none; margin: 0; padding: 0; }
+    nav a { display: block; min-height: 2.75rem; padding: .45rem .25rem .45rem 0; }
+    main {
+      padding: clamp(1rem, 4vw, 3rem);
+      background: var(--paper);
+      border: 1px solid var(--rule);
+      border-radius: .75rem;
+    }
+    .pending {
+      margin: 0 0 2rem;
+      padding: .75rem 1rem;
+      border-left: .25rem solid #996322;
+      background: #f6ecd7;
+      color: #57380e;
+    }
+    section { scroll-margin-top: 1rem; }
+    section + section { margin-top: 1.75rem; padding-top: 1.75rem; border-top: 1px solid var(--rule); }
+    h2 { color: var(--green); font-size: clamp(1.55rem, 4.5vw, 2rem); margin: 0 0 .8rem; }
+    p { margin: 0 0 .9rem; }
+    ul { padding-inline-start: 1.25rem; margin-block: 0 .9rem; }
+    main li + li { margin-top: .55rem; }
+    section > :last-child { margin-bottom: 0; }
+    .source { color: var(--muted); font-size: .9375rem; }
+    .field { color: #684011; }
+
+    @media (max-width: 45rem) {
+      .layout { grid-template-columns: minmax(0, 1fr); }
+      nav { position: static; }
+      nav ul { display: flex; flex-wrap: wrap; column-gap: 1rem; }
+    }
+    @media print {
+      body, main, .hero { background: white; color: black; }
+      .wrap { width: 100%; }
+      .hero, .layout, main { padding: 0; border: 0; }
+      .hero { margin-bottom: 1rem; }
+      .game, .version, h2, a { color: black; }
+      .layout { display: block; }
+      nav, .skip { display: none; }
+      h2 { break-after: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#policy">Перейти к тексту политики</a>
+  <header class="hero">
+    <div class="wrap">
+      <p class="game">Дачный багажник</p>
+      <h1>Политика конфиденциальности</h1>
+      <p class="version">Рекламная версия 1.0.0 для Android</p>
+    </div>
+  </header>
+
+  <div class="wrap layout">
+    <nav aria-label="Содержание политики">
+      <p>Содержание</p>
+      <ul>
+        <li><a href="#operator">Оператор</a></li>
+        <li><a href="#progress">Игровой прогресс</a></li>
+        <li><a href="#advertising">Реклама</a></li>
+        <li><a href="#permissions">Разрешения Android</a></li>
+        <li><a href="#choice">Согласие и отказ</a></li>
+        <li><a href="#rights">Права и обращения</a></li>
+        <li><a href="#publication">Публикация политики</a></li>
+      </ul>
+    </nav>
+
+    <main id="policy" tabindex="-1">
+    
+      <section id="operator" aria-labelledby="operator-title">
+        <h2 id="operator-title">Оператор</h2>
+        <p>Политика применяется к рекламной версии игры «Дачный багажник» для Android, идентификатор приложения <span class="field">ru.dachnybagazhnik.game</span>.</p>
+        <p>Контакт для поддержки и запросов о персональных данных — <span class="field">dxdxx26@gmail.com</span>.</p>
+        <p>Дата вступления политики в силу — <span class="field">07.12.2026</span>.</p>
+      </section>
+
+      <section id="progress" aria-labelledby="progress-title">
+        <h2 id="progress-title">Игровой прогресс</h2>
+        <p>Игра сохраняет на устройстве текущий рейс, укладку и историю ходов, результаты кампании и дневных заданий, монеты, расходники, награды и настройки. На устройстве также хранятся выбор рекламной версии, решение об обработке данных и отметка времени для интервала между показами. Эти сведения нужны для продолжения игры, сохранения вашего выбора и ограничения частоты показов.</p>
+        <p>Для игры не требуется аккаунт. Приложение хранит игровые сохранения в своём каталоге на устройстве и не отправляет их в рекламную сеть. После входа в рекламную версию основной игровой процесс доступен без интернета.</p>
+        <p>Записи хранятся до очистки данных приложения или его удаления. Чтобы очистить прогресс и локальные настройки, откройте настройки Android, выберите «Дачный багажник» в списке приложений и нажмите «Очистить данные» в разделе хранилища. Если Android создал резервную копию, её хранение и удаление зависят от настроек резервного копирования устройства.</p>
+      </section>
+
+      <section id="advertising" aria-labelledby="advertising-title">
+        <h2 id="advertising-title">Реклама и данные SDK</h2>
+        <p>Игра использует Рекламную сеть Яндекса (РСЯ) через Yandex Mobile Ads SDK 8.7.0. В состав интеграции входит AppMetrica SDK 8.0.0. Межстраничная реклама может появляться на экране результата, а баннер — на поле кампании с 11-го рейса. По своему выбору вы можете посмотреть рекламу за подсказку, отмену хода или удвоение монет.</p>
+        <p>При сетевом обращении рекламный сервис получает IP-адрес. В зависимости от настроек SDK может обрабатывать технические сведения об устройстве и приложении, идентификаторы и события взаимодействия с объявлениями, например показ или нажатие. Данные используются для загрузки, подбора и показа объявлений и измерения их эффективности. 
+        <p>Рекламный SDK передаёт данные с устройства напрямую рекламному сервису.
+        <p>Направить запрос о ранее переданных данных можно по контакту оператора.</p>
+        <p class="source"><a href="https://ads.yandex.com/helpcenter/ru/dev/android/app-privacy-android">Данные Yandex Mobile Ads</a> · <a href="https://ads.yandex.com/helpcenter/ru/support/faq/sdk-integration">Интеграция AppMetrica</a> · <a href="https://yandex.ru/legal/confidential/ru/">Политика Яндекса</a></p>
+      </section>
+
+      <section id="permissions" aria-labelledby="permissions-title">
+        <h2 id="permissions-title">Разрешения Android</h2>
+        <ul>
+          <li><code>INTERNET</code> используется для сетевых обращений рекламного SDK.</li>
+          <li><code>ACCESS_NETWORK_STATE</code> позволяет проверить, доступна ли сеть для рекламы.</li>
+          <li><code>com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE</code> заявлено библиотекой для работы со службой сведений об источнике установки Google Play.</li>
+          <li><code>DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</code> — внутреннее разрешение с префиксом пакета приложения для защиты приёмников системных событий.</li>
+        </ul>
+        <p>Игра не запрашивает доступ к геолокации, камере, микрофону, контактам и общим файлам устройства. Отслеживание геолокации в рекламном SDK выключено. Разрешения Android <code>AD_ID</code> и <code>ACCESS_ADSERVICES_AD_ID</code> исключены из манифеста.</p>
+      </section>
+
+      <section id="choice" aria-labelledby="choice-title">
+        <h2 id="choice-title">Согласие и отказ</h2>
+        <p>При первом запуске игра сообщает о рекламе. Выбор обработки данных находится на отдельном экране «Данные для рекламы». Игра начинает запрашивать рекламу после принятия рекламной версии и выбора «Разрешить обработку». При выборе «Отказаться и выйти» приложение закрывается.</p>
+        <p>Чтобы отозвать согласие, откройте «Настройки», найдите раздел «Реклама и данные» и выберите «Отозвать согласие и выйти». Игра отключит новые загрузки и показы рекламы и закроется. Прогресс останется на устройстве. При следующем запуске игра снова предложит сделать выбор. Для удаления ранее переданных данных используйте порядок, описанный в разделе о рекламе.</p>
+        <p>Возрастная категория в RuStore — <span class="field">6+</span>. 
+      </section>
+
+      <section id="rights" aria-labelledby="rights-title">
+        <h2 id="rights-title">Права и обращения</h2>
+        <p>Вы или ваш законный представитель можете обратиться к оператору за сведениями об обработке ваших персональных данных, их уточнением, блокированием или удалением. Согласие также можно отозвать в настройках игры. Действия или бездействие оператора можно обжаловать в Роскомнадзоре или в суде.</p>
+        <p>При обращении оператор получает адрес для ответа, текст сообщения и сведения, которые вы предоставили для рассмотрения запроса. 
+      </section>
+
+      <section id="publication" aria-labelledby="publication-title">
+        <h2 id="publication-title">Публикация политики</h2>
+        <p>Актуальная политика доступна на этой странице. Ссылку можно открыть из карточки игры в RuStore, с экрана «Данные для рекламы» и из раздела «Реклама и данные» в настройках игры.</p>
+        <p>Эта страница состоит из HTML и CSS. На ней нет форм, рекламных скриптов и счётчиков. При открытии страницы GitHub Pages сохраняет IP-адрес посетителя в целях безопасности. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">Сбор данных в GitHub Pages</a> · <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Политика GitHub</a></p>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
